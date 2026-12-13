@@ -10,7 +10,7 @@ jobs:
     permissions:
       contents: write
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - name: Check the tag has a changelog entry
         run: |
           VERSION="${GITHUB_REF_NAME#v}"
